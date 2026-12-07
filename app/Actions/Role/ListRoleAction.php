@@ -15,7 +15,7 @@ final readonly class ListRoleAction
     /**
      * @phpstan-param Fluent<string, mixed> $params
      *
-     * @phpstan-return LengthAwarePaginator<int, Role>
+     * @phpstan-return LengthAwarePaginator<int, Role>|Collection<int, Role>
      */
     public function execute(Fluent $params): LengthAwarePaginator|Collection
     {
